@@ -1,0 +1,7 @@
+@media (max-width:1024){
+    html{
+        font-size: var(--base-size-tab);
+    }
+
+    
+}

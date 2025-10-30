@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>예제</title>
+    <link rel="stylesheet" href="./ex1.css">
+</head>
+<body>
+    <script>
+        let userName=prompt("당신의 이름을 입력해주세요")
+        let grade=prompt("학년을 입력해주세요")
+        let classNumber=prompt("반을 입력해주세요")
+        
+        let scoreKorean = Number(prompt("국어점수를 입력해주세요"))
+        let scoreEnglish = Number(prompt("영어점수를 입력해주세요"))
+        let scoreMath = Number(prompt("수학점수를 입력해주세요"))
+        let scoreSociety = Number(prompt("사회점수를 입력해주세요"))
+
+        let total = scoreKorean + scoreEnglish + scoreMath + scoreSociety
+        let scoreAver = total / 4
+        // let scoerAver=(total/4).toFixed(2)
+        console.log(scoreAver.toFixed(2))
+
+        let scoreGrade = scoreAver>=90?"A":scoreAver>=80?"B":scoreAver>=70?"C":"D"
+        alert(scoreGrade)
+
+        document.write(`
+
+        <table>
+            <caption>${userName}님의 성적표</caption>
+            <tr>
+                <th>이름</th>
+                <td>${userName}</td>
+                <th>학년</th>
+                <td>${grade}</td>
+                <th>반</th>
+                <td>`+classNumber+`</td>
+             </tr>
+
+            <tr>
+                 <th>국어</th>
+                 <td colspan="5">`+scoreKorean+`</td>
+            </tr>
+            
+            <tr>
+                 <th>영어</th>
+                 <td colspan="5">`+scoreEnglish+`</td>
+            </tr>
+            
+            <tr>
+                 <th>수학</th>
+                 <td colspan="5">`+scoreMath+`</td>
+            </tr>
+            
+            <tr>
+                 <th>사회</th>
+                 <td colspan="5">`+scoreSociety+`</td>
+            </tr>
+            
+            <tr>
+                 <th>합계</th>
+                 <td colspan="2">`+total+`</td>
+                 <th>평균</th>
+                 <td colspan="2">`+scoreAver.toFixed(2)+`</td>
+            </tr>
+
+            <tr>
+                    <th>등급</th>
+                    <td colspan="5">${scoreGrade}등급</td>
+            </tr>
+        </table>
+        `)
+    </script>
+</body>
+</html>

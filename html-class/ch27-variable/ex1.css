@@ -1,0 +1,9 @@
+table{border-collapse: collapse; border-top: 5px solid pink;}
+
+td{min-width: 100px; padding: 10px;
+    border: 1px solid pink; border-right: none;}
+
+th{padding: 20px 30px; background-color: pink;
+    border: 1px solid pink;}
+
+caption{margin-bottom: 20px; font-weight: 700; font-size: 40px;}

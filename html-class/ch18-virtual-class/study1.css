@@ -1,0 +1,76 @@
+.a{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+}
+
+
+/* :hover -> 마우스를 올렸을 때 반응 */
+.a:hover{
+    background-color: blue;
+    width:200px;
+    font-size:2rem;
+}
+
+.b{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+}
+
+/* :active-> 클릭하고 있을 때 반응 */
+.b:active{
+    background-color: #000;
+    color: #fff;
+}
+
+.box{
+    background-color: aquamarine;
+    width: 300px;
+    height: 300px;
+}
+
+.c{
+    background-color: rebeccapurple;
+    width: 100px;
+    height: 100px;
+}
+
+/* box클래스 안의 c클래스에 마우스를 올렸을 때 스타일 변경 */
+.box .c:hover{font-size: 2rem;}
+
+
+/* box클래스(부모태그)에 마우스를 올렸을 때 c클래스(자식 태그) 색상 변경 */
+.box:hover .c{background-color: gold;}
+
+.d{
+    border: 1px solid red;
+}
+
+/* d클래스의 첫번째 자식 태그 생성 - 무조건 첫 번째로 감*/
+.d::before{
+    content: "";
+    border: 1px solid blue;
+    width: 100px;
+    height: 100px;
+    display: block;
+}
+
+.d:hover::before{
+    background-color: blue;
+}
+/* 디스플레이가 블록형태여야 박스에 대한 높이, 넓이를 바꿔줄수 있음 */
+/* 인라인블록형태->베이스라인에 맞춰서 배열 */
+/* 블록->위에 */
+
+
+/* d클래스의 마지막 자식 태그 생성 - 무조건 맨마지막으로 감*/
+.d::after{
+    content: "마지막번째 가상의 자식 태그";
+    border: 1px solid red;
+    display: block;
+    width: 100px;
+    height: 50px;
+}
+
+

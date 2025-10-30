@@ -1,0 +1,77 @@
+*{margin: 0; padding: 0;}
+ul{list-style: none;}
+.station{
+    width: 100%;
+    height: 700px;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.train{
+     /* 부모태그(station) 갯수에 배수% / 만약 기본 사이즈 수정 시 별도로 사이즈 수정을 안해도 되기 때문에 %로 입력해줌 
+    ex) 슬라이드 5개-500%. 자바스크립트에서 수정해도 되서 별도의 치수 안해도 됨*/
+    height: 100%;
+    display: flex;
+    transition: all 0.6s ease 0s;
+}
+
+.train>li{
+    /* width: 1500px; 치수 입력보단 flex:1로 했을 때 자동으로 1:1 비율로 가져가기 때문에 편함*/
+    flex:1;
+}
+
+.train>li:nth-of-type(1){background-color: red;}
+.train>li:nth-of-type(2){background-color: green;}
+.train>li:nth-of-type(3){background-color: blue;}
+
+/* #btn-prev{
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+#btn-next{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+} */
+
+.controler{
+    position: absolute;
+    width: 90%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: space-between;
+}
+
+.pagination{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 40px;
+    border: 1px solid lime;
+    display: flex;
+    gap: 20px;
+}
+
+.pagination span{
+    font-size: 0;
+    height: 0.7rem;
+    aspect-ratio: 1/1;
+    background-color: aquamarine;
+    border-radius: 100px;
+    opacity: 0.5;
+    cursor: pointer;
+    transition: all 0.5s ease 0s;
+    /* 비활성화 스타일을 먼저 입력 */
+}
+
+.pagination span.on{
+    opacity: 1;
+    aspect-ratio: 4/1;
+}

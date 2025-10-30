@@ -1,0 +1,68 @@
+*{margin: 0px; padding: 0px;}
+ul,ol{list-style: none;}
+
+@font-face{ font-family: 'PretendardSB';
+    src: url(./font/Pretendard-SemiBold.otf);}
+
+
+html{
+    font-family: 'PretendardSB';
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 100%;
+    text-transform: uppercase}
+
+
+.common-frame{
+    display: flex;
+    width: 1600px;
+    margin: 0 auto;
+    flex: 1;
+}
+    
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+li{
+    width: 138px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+img{
+    width: 100px;
+    height: 100px;
+    padding-right: 534px;
+}
+
+.banner{
+    background: url(./img/ex6.jpg) no-repeat 50% 50% / cover;
+    margin: 0 auto;
+    height: 700px;
+    margin-bottom: 184px;
+    border-top: 2px solid #BE0707;
+    /* border-top:#be0707; */
+    /* border-width: 2px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+h1{
+   font-family: "Aboreto", system-ui;
+   font-weight: 400;
+   font-size: 140px;
+   line-height: 100%;
+   text-align: center;
+   text-transform: uppercase;
+   color: #fff;
+}

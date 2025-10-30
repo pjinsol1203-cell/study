@@ -1,0 +1,60 @@
+*{margin: 0px; padding: 0px;}
+ul,ol{list-style: none;}
+
+
+@font-face{
+    font-family: 'PretendardR';
+    src: url(./font/Pretendard-Regular.otf);}
+
+html{
+    font-size: 20px;
+    font-family: 'PretendardR';
+    font-weight: 400;
+}
+
+.common-frame{
+    width: 1600px;
+    margin: 0 auto;  /*좌우여백 및 가운데 정렬 */
+}
+
+/* 하나만 명확하게 선택하기 위해서 클래스 명을 여러개 설정함. common-frame=c1 */
+.c1 h1{
+    padding-top: 160px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: "Aboreto", system-ui;
+    font-size: 50px;
+    line-height: 1;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.c1 p{
+    line-height: 140%;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+.banner{
+    max-width: 3000px;
+    height: 700px;
+    margin-top: 93px;
+    margin-bottom: 92px;
+    background: url(./img/ex5-1.jpg) no-repeat 50% 50% / cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; }
+
+.banner h2{
+    width: 1600px;
+    font-size: 7.5rem;   
+    /* 기본 px이 20px이니까 20px=1rem,
+    패딩, 폰트, 마진은 rem으로 작성하기 -> 반응형 */
+    
+    line-height: 90%;
+    text-transform: uppercase;
+    color: #fff;
+    font-family: "Aboreto", system-ui;
+}
+

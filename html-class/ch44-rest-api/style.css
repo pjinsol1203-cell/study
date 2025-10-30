@@ -1,0 +1,119 @@
+*{margin: 0; padding: 0;}
+img{max-width: 100%;}
+ul{list-style: none;}
+a{color: inherit; text-decoration: none;}
+
+/* 와이드모니터 (1920px~ */
+@media (min-width:1920px){
+    .common-frame{
+    width: 1920px;
+    margin: 0 auto;}
+}
+
+.common-frame{
+    width: 1280px;
+    margin: 0 auto;}
+
+h1{
+    padding-top: 6rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+h1+p{
+    text-align: center;
+    margin-bottom: 3rem;
+}
+h3{
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.animal-list{
+    display: grid;
+    grid-template-columns: repeat(5,minmax(100px,1fr));
+    /* 5개의 컬럼, 너비 최소 100px, 최대 1fr (1:1:1비율로 만들겠다는 뜻 */
+    gap: 3rem 1rem;
+}
+
+.ani-dl{
+    display: grid;
+    grid-template-columns: repeat(2,minmax(40%,1fr));
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    gap: 0.25rem;
+}
+
+.ani-dl dt{
+    font-weight: bold;
+}
+
+.animal-list img{
+    width: 100%;
+    aspect-ratio: 1/1.5;
+    object-fit: cover;
+}
+
+html{font-size: 18px;}
+
+.detail{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* 1:1 = 1fr 1fr / 열의 너비가 다르면 1.5fr 1fr 이런식으로. fr = 비율단위 */
+    gap: 1rem;
+}
+
+.detail h1{
+    grid-column: 1/3;
+}
+
+@media (max-width:1280psx){
+    .common-frame{
+    width: auto;
+    margin: 0 3rem;}
+    html{font-size: 16px;}
+}
+
+@media (max-width:1100px){
+    .animal-list{
+    display: grid;
+    grid-template-columns: repeat(4,minmax(100px,1fr));
+    gap: 3rem 1rem;}
+}
+
+@media (max-width:900px){
+    .animal-list{
+    display: grid;
+    grid-template-columns: repeat(3,minmax(100px,1fr));
+    gap: 3rem 1rem;}
+}
+
+@media (max-width:768px){
+    .common-frame{
+    width: auto;
+    margin: 0 1rem;}
+
+    html{font-size: 14px;}
+
+    .detail{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    }
+
+    .detail h1{
+        grid-column: 1;
+    }
+}
+
+@media (max-width:600px){
+      .animal-list{
+    display: grid;
+    grid-template-columns: repeat(2,minmax(100px,1fr));
+    gap: 3rem 1rem;}
+}
+
+@media (max-width:300px){
+      .animal-list{
+    display: grid;
+    grid-template-columns: repeat(1,minmax(100px,1fr));
+    gap: 3rem 1rem;}
+}

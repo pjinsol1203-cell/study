@@ -1,0 +1,85 @@
+*{margin: 0px; padding: 0px;}
+:root{
+    --base-size-wide:22px;
+    --base-size-pc:20px;
+    --base-size-tab:18px;
+    --base-size-mobile:14px;
+}
+
+
+
+.banner{
+    height:599px;
+    background:url(./img/ex.2.png) no-repeat 50% 50% /cover;
+}
+
+
+
+h2{
+    font-family: "Aboreto", system-ui;
+    font-weight: 400;
+    font-size: 2.5rem;
+    color: #fff;
+    text-align: center;
+    padding-top: 270px;
+}
+    .main{
+    width: 1600px;
+    margin: 0 auto;}
+
+
+h1{
+    font-family: "Aboreto", system-ui;
+    font-weight: 400;
+    font-size: 6rem;
+    line-height: 90%;
+    margin-top: 120px;
+    margin-bottom: 88px;
+}
+
+@font-face{
+    font-family:"pretendard-regular";
+    src: url(./font/Pretendard-Regular.otf);
+}
+
+.t1 {
+    font-family:"pretendard-regular";
+    font-size: 1rem;
+    line-height: 140%;
+    text-align:left;
+    border-top: 1px solid #000;
+}
+
+img{
+    height: 432;
+    padding-top: 66px;
+    padding-bottom: 27px;
+
+}
+
+.t2 {
+    font-family:"pretendard-regular";
+    font-size: 1rem;
+}
+
+
+@media (max-width:1600px){
+    html{font-size: var(--base-size-tab);}
+    h1{font-size: 3.3rem;}
+    img{max-width: 100%;
+        margin-right: 2rem;
+    height: auto;      
+    display: block;}
+    .main{ margin: 0 2rem;
+        width: auto;
+    
+}
+}
+
+@media (max-width:768px){
+    html{font-size: var(--base-size-mobile);}
+    h2{font-size: 2.5rem;}
+    h1{font-size: 40px;}
+    p{font-size: 1rem;}
+    .main{margin: 0 1rem;}
+}

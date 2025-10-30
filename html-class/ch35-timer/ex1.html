@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>예제</title>
+    <link rel="stylesheet" href="./ex1.css">
+</head>
+<body>
+    <div class="popup">
+        <p>네이버 페이지로 이동됩니다. - <span id="second">7</span>초</p>
+        <button id="btn-stay">현재 페이지에 그냥 있기..</button>
+    </div>
+    <script src="./ex1.js">
+        let second = document.querySelector("#second")
+        let sec = 7
+        let timer = setInterval(function(){
+            sec--
+            second.innerHTML = sec
+        },1000)
+        setTimeout(function(){
+            clearInterval(timer)
+        },7000)
+
+        let navershedule = setTimeout(function(){
+            location.href = "https://www.naver.com/"
+        },7000)
+
+        document.querySelector("#btn-stay").addEventListener("click",()=>{
+            clearTimeout(navershedule)
+            clearInterval(timer)
+            document.querySelector(".popup").classList.add("on")
+        })
+    </script>
+</body>
+</html>

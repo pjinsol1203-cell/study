@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>제이쿼리</title>
+    <script src="./jquery-3.7.1.min.js"></script>
+    <script src="./study2.js"></script>
+   <style>
+        .tab-desciption>section{display: none;}
+        .tab-desciption>section.on{display: block;}
+    </style>
+</head>
+<body>
+    <h1>css() 메서드</h1>
+    <p>선택한 태그들에 대하여 스타일을 변경할 때 사용하는 함수</p>
+    <p class="a">Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+    Consequatur velit aut totam, molestias harum odio unde voluptates, dolor illum a, quas cum sint omnis facere id autem sequi! Veritatis, vero.</p>
+    
+    <h1>html() 메서드</h1>
+    <p>선택된 태그의 내용을 가져오거나 새로운 내용으로 바꿀 때 사용하는 함수다.</p>
+    <p class="b">Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+    Doloribus vel assumenda delectus facilis quaerat? 
+    Sapiente error atque voluptatibus molestias dolorum facere excepturi quae? 
+    Architecto mollitia dolorum minus veritatis, suscipit consectetur.</p>
+
+    <h1>attr() 메서드</h1>
+    <p>선택된 태그의 속성값을 가져오거나 변경할 때 사용하는 함수다.</p>
+    <a href="https://www.naver.com/" class="c">네이버로 바로 가기.</a>
+
+    <h1>클래스 메서드</h1>
+    <p>선택된 태그의 클래스를 추가하거나 삭제할 수 있다.</p>
+    <p class="d">Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+    Consectetur distinctio saepe dignissimos perferendis, minima ad magni quisquam nam beatae exercitationem vero, voluptatibus provident ex cumque unde, officia quas quae iure?</p>
+
+    <h1>포함관계 이용하여 태그 선택</h1>
+    <ul class="lists">
+        <li>list1</li>
+        <li>list2</li>
+        <li class="e">list3</li>
+        <li>list4</li>
+        <li>list5</li>
+    </ul>
+
+    <h1>클릭 이벤트리스너 등록</h1>
+    <div class="frame">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur qui ut maxime esse nobis asperiores illum molestias quidem nulla, obcaecati, officia ex veritatis! Consequatur voluptatum eligendi ad sapiente ipsa blanditiis?</div>
+    <button class="btn">click!</button>
+
+    <h1>index() 함수</h1>
+    <p>선택한 태그의 부모 기준 자식 순번을 리턴하는 함수</p>
+    <ul class="tabs">
+        <li>tab1</li>
+        <li>tab2</li>
+        <li>tab3</li>
+    </ul>
+    <div class="tab-desciption">
+        <section class="on">Lorem1 ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt aperiam illum assumenda nam excepturi, ratione, earum at similique corrupti recusandae, exercitationem maiores eos totam saepe esse vero libero quod soluta?</section>
+        <section>Lorem2 ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt aperiam illum assumenda nam excepturi, ratione, earum at similique corrupti recusandae, exercitationem maiores eos totam saepe esse vero libero quod soluta?</section>
+        <section>Lorem3 ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt aperiam illum assumenda nam excepturi, ratione, earum at similique corrupti recusandae, exercitationem maiores eos totam saepe esse vero libero quod soluta?</section>
+    </div>
+</body>
+</html>

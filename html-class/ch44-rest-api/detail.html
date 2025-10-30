@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상세페이지</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./js/animal.js"></script>
+    <script src="./js/getQueryParam.js"></script>
+</head>
+<body>
+    <div class="common-frame detail">
+        <h1>상세페이지</h1>
+        <figure>
+            <img src="./img/cat1.jpg" alt="고양이 이름 사진">
+        </figure>
+        <div class="txt-detail">
+            <dl class="ani-dl">
+                <dt>이름</dt>
+                <dd>구리</dd>
+                <dt>나이</dt>
+                <dd>2살</dd>
+                <dt>성별</dt>
+                <dd>여아</dd>
+                <dt>중성화여부</dt>
+                <dd>중성화O</dd>
+            </dl>
+            <p>언제나 털이 흐트러지면 안 된다고 생각함. 새 목걸이를 자랑하기 위해 일부러 창가에 앉아 있음.</p>
+        </div>
+    </div>
+    <script>
+    let aid = getQueryParam("aid")
+    const detail = document.querySelector(".detail")
+    detail.innerHTML = `<h1>상세페이지</h1>
+    <figure>
+        <img src="./img/${animalArray[aid].aThumb}" alt="고양이 이름 사진">
+    </figure>
+    <div class="txt-detail">
+        <dl class="ani-dl">
+            <dt>이름</dt>
+            <dd>${animalArray[aid].aname}</dd>
+            <dt>나이</dt>
+            <dd>${animalArray[aid].aAge}</dd>
+            <dt>성별</dt>
+            <dd>${animalArray[aid].aGender}</dd>
+            <dt>중성화여부</dt>
+            <dd>${animalArray[aid].aSur?"중성화O":"중성화X"}</dd>
+        </dl>
+        <p>${animalArray[aid].aChar}</p>
+    </div>`
+    // alert(getQueryParam("aid"))
+    </script>
+</body>
+</html>

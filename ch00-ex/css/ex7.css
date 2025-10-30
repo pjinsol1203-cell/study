@@ -1,0 +1,111 @@
+*{margin: 0; padding: 0;}
+ul{list-style: none;}
+
+@font-face{
+    src: url(./font/Pretendard-Regular.otf);
+    font-family: 'PretendardR';
+}
+
+@font-face{
+    src: url(./font/Pretendard-SemiBold.otf);
+    font-family: 'PretendardSB';
+}
+
+@font-face{
+    src: url(./font/Aboreto-Regular.ttf);
+    font-family: 'Abore';
+}
+
+html{
+    text-transform: uppercase;
+    text-align: center;
+}
+
+header .common-frame{
+    width: 1600px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+header{
+    position: fixed;
+    left:0;
+    top:0;
+    width:100%;
+}
+
+
+.lnb{
+    font-family: 'PretendardR';
+    font-size: 16px;
+    font-weight: 400;
+    display: flex;
+    flex: 1;
+    gap: 20px;
+    height: 30px;
+    color: #fff;
+    justify-content: flex-end;
+}
+
+.gnb{
+    font-family: 'PretendardSB';
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    width: 966px;
+    height: 70px;
+    gap: 10px;
+    color: #fff;
+    justify-content: flex-end;
+    align-items: center;
+}
+.gnb li {
+    flex: 1;
+}
+
+
+.banner{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background: url(./img/ex7.jpg) no-repeat 50% 50%;
+    margin: 0 auto;
+    height: 963px;
+}
+
+
+.banner h1{
+    color: #fff;
+    font-family: 'Abore';
+    font-weight: 400;
+    font-size: 140px;
+    line-height: 90%;
+    text-align: left;
+    width: 1600px;
+}
+
+h2{
+    padding-top: 120px;
+    font-family: 'Abore';
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 100%;
+}
+
+p{
+    font-family: 'PretendardR';
+    font-size: 20px;
+    font-weight: 400;
+    padding-top: 20px;
+    padding-bottom: 80px;
+}
+
+.img2{
+    background: url(./img/ex7-2.jpg) no-repeat 50% 50%;
+    margin: 0 auto;
+    width: 1600px;
+    height: 441px;
+    margin-bottom: 155px;
+}
+

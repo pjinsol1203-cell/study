@@ -1,0 +1,80 @@
+*{
+    margin: 0; padding: 0px;
+}
+
+html{
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+.top{
+    height:250px;
+    background:url("./img/sub_vis01_02.jpg") no-repeat 50% 50% / cover;
+}
+
+.mention{
+    width: 1200px;
+    margin: 0 auto;
+    }
+
+.a{
+    font-size: 30px;
+    text-align: left;
+    margin-bottom: 100px;
+    background: url(./img/sub_tit_line.gif) repeat-x 0 50%;
+}
+
+div h2 span {
+    background-color: #fff;
+    padding-right: 50px;
+}
+
+#line{
+    box-sizing: 1200px;
+    position: 50% 50%;
+}
+
+@font-face {
+    font-family:"풀무원체";
+    src: url(./font/PulmuoneLOHASBold.woff);
+}
+     
+    
+.ment1{
+    font-family:"풀무원체", sans-serif ;
+    font-size: 52px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.ment2{
+    font-family:"풀무원체", sans-serif;
+    font-size: 35px;
+    text-align: center;
+    padding: 0 70px;
+    margin-bottom: 50px;
+}
+
+div h3 span{
+color: #7EAE4B;
+}
+
+
+.frame{
+    background: gray;
+    box-sizing: border-box;
+    width: 810px;
+    padding: 40px 90px 50px;
+    margin: 0% auto;
+    text-align: center;
+}
+
+
+
+.ment3{
+    font-family: "Noto Sans KR", sans-serif;
+    margin-bottom: 25px;
+}
+
+.ment4{
+    font-family: "Noto Sans KR", sans-serif;
+}

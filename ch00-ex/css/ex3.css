@@ -1,0 +1,156 @@
+*{margin: 0px; padding: 0px;}
+
+@font-face{
+    font-family: 'PretendardR';
+    src: url(../font/Pretendard-Regular.otf);}
+
+@font-face{
+    font-family: 'PretendardB';
+    src: url(../font/Pretendard-Bold.otf);}
+
+    :root{
+    --base-size-wide:22px;
+    --base-size-pc:20px;
+    --base-size-tab:18px;
+    --base-size-mobile:14px;
+}
+
+
+.main{
+    height: 599px;
+    background: url(../img/ex3_main1.png) no-repeat 50% 70% / cover;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    /* 화면이 변동되도 텍스트가 가운데를 유지하게 하려면 flex 후 가운데 정렬 */
+    border-radius: 0px 0px 150px 150px;  
+}
+
+h1{
+    width: 1440px;
+    font-size: 2.5rem;
+    text-align: center;
+    padding-top: 270px;
+    font-family: "Aboreto", system-ui;
+    line-height: 90%;
+    font-weight: 400;
+    color: #fff;
+}
+
+.wrap{
+    width: 1600px; 
+    /* width는 rem 기입 x */
+    margin: 0 auto;
+}
+
+h2{
+    background: url(../img/deco.svg) no-repeat 50% -10%;
+    padding-top: 10rem;
+    font-size: 7.5rem;
+    text-align: center;
+    font-weight: 400;
+    line-height: 90%;
+    font-family: "Aboreto", system-ui;
+}
+
+.t1 {
+    font-family: 'PretendardR';
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 2rem;
+    line-height: 140%;
+    text-transform: uppercase;
+}
+
+span{
+    color: #770000;
+}
+
+.box{
+    display: flex;
+    height: auto;
+    gap: 1rem;
+    padding-top: 5rem;
+    padding-bottom: 2.5rem;
+}
+
+div>img{
+    width: 50%;
+    height: 100%;
+    border-radius: 1rem;
+    object-fit: cover;
+}
+
+.t2{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-family: "Aboreto", system-ui;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.t3{
+    font-family: 'PretendardR';
+    font-size: 1rem;
+    padding-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+strong{
+    font-style: none;
+    font-family: 'PretendardB';
+    text-transform: uppercase;
+}
+
+.t4{
+    font-family: 'PretendardR';
+    font-size: 1rem;
+    line-height: 140%;
+    text-transform: uppercase;
+}
+
+body{
+    background: url(../img/BACKGROUND.png) no-repeat 50% 924px;
+}
+
+
+@media (max-width:1024px){
+    html{font-size: var(--base-size-tab);}
+    h2{font-size: 4.4rem; margin: 0 auto;}
+    .t1,.t3,.t4{font-size: 1rem;}
+    .t2{font-size: 2rem;}
+    .box{margin: 0 auto;}
+    .wrap{
+    width: auto;
+    margin: 0 2rem;
+    padding-bottom: 218px;}
+}
+
+
+@media (max-width:768px){
+    html{font-size: var(--base-size-mobile);}
+    h2{font-size: 4.1rem; margin: 0 auto;
+    background: url(../img/deco.svg) no-repeat 50% -60%;}
+    .t1,.t3,.t4{font-size: 1rem;}
+    .t2{font-size: 2rem;}
+    .box{margin: 0 auto;
+        display: flex;
+        object-fit: cover;
+        flex: 1;
+        flex-direction:column;
+        aspect-ratio: 365 / 200;}
+
+    .wrap{
+    width: auto;
+    margin: 0 1rem;
+    padding-bottom: 218px;
+    }
+
+    /* div>img{ */
+        /* 반응형 할 때는 이미지를 px로 지정하지 않음 */
+    /* width: 100%; */
+    /* height: 50%;} */
+    /*50%로 입력할 경우, 부모의 높이 기준 50%이기 때문에 가로는 %보다는 px로*/
+    /* aspect-ratio: 365 / 200; */
+    /* 가로세로 입력 */
+}

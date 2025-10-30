@@ -1,0 +1,58 @@
+*{}
+header{
+    border-bottom: 2px solid #BE0707;
+    height: 100px;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+}
+
+header .common-frame{
+    width: 1600px;
+    margin: 0 auto;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* logo 이미지 삽입 시 svg 파일로 다운 받아서 사용할 것 */
+.logo{
+    back
+}
+
+
+.gnb{
+    display: flex;
+    width: 966px;
+    height: 100px;
+}
+
+.gnb>li{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+}
+
+.banner{
+    height: 700px;
+    background: url(./img/ex6.jpg) no-repeat 50% 50% / 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;}
+
+    h1{
+    color: #fff;
+    text-transform: uppercase;
+    font-family: "Aboreto", system-ui;
+    }
+    
+
+
+.banner h1{
+    width: 1600px;
+}
